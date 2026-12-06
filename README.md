@@ -25,7 +25,7 @@
 
 ## Status
 
-Repository initialized for site development.
+本番サイト: https://bouhan.rss7.net/ 。公開済み。収益化と最終受入の未完了項目は [Issue #14](https://github.com/oosaka0123-sudo/bouhan-lab/issues/14) を正本とする。詳細・再開条件は [HANDOFF.md](HANDOFF.md) を参照。
 
 ## 現在の実装
 - TOP + 4問30秒防犯診断
@@ -34,9 +34,10 @@ Repository initialized for site development.
 - robots.txt / sitemap.xml / 404 / canonical / OGP / Article JSON-LD
 - 情報記事のみAdSenseプレースホルダ、比較記事はアフィリエイト導線優先
 
-## 公開前チェック
-- AdSense審査後に実広告コードを設定
-- ASP提携後にdata-affiliate-placeholderを公式リンクへ置換
-- お問い合わせ送信先を設定
-- 独自ドメイン採用時はcanonical / sitemap / robotsのBASEを一括変更
+## 運用・受入チェック
+- AdSenseの審査・承認済み広告コードと ads.txt を確認する（未確認のIDは設定しない）
+- Amazon / ValueCommerce の導線は実装済み。実際の表示・商品同一性・計測は別途受入する
+- SECOM / ALSOK は公式広告素材を承認済みの安全な経路で設定するまで広告枠を非表示にする
+- お問い合わせは運営元のフォームへ接続済み。送信せず表示・導線を確認する
+- 独自ドメイン変更時はcanonical / sitemap / robotsのBASEを一括変更
 - 実機レビューは実測データ取得後のみ公開

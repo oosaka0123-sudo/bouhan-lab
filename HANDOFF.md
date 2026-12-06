@@ -1,10 +1,20 @@
 # HANDOFF.md — 防犯ラボ 完全版引き継ぎ
 
-更新日: 2026-10-14 JST
+更新日: 2026-12-06 JST
 
 このファイルは、防犯ラボの次セッション開始用の引き継ぎです。
 現在状態の正本は GitHub の current code / PR / Actions / Commit です。
 このファイルは「次に何を確認して、どこから再開するか」をまとめる目的で使います。
+
+## 現行の再開点（2026-12-06 JST）
+
+未完了の受入条件は [Issue #14](https://github.com/oosaka0123-sudo/bouhan-lab/issues/14) を正本とする。以下の旧セクションは過去の設計・実績であり、現在の状態や端末選択にはこの節と ai-master の最新規則を優先する。
+
+- 最新確認コミット（今回の文書変更前）: `80e5cf375dbe32fcef4f0dd891f050f44f1c8890`。お問い合わせは運営元の `https://rss7.net/contact.html` に接続済み（ソース確認、送信未実施）。
+- 12月5日の本番受入記録: sitemap 54 URL が HTTP 200。デプロイ橋 [run 46152588802](https://github.com/oosaka0123-sudo/web-de-nandemo-dekiru/actions/runs/46152588802) の deploy と Verify production が成功（12月6日に Actions の工程結果を再確認）。この記録だけでは12月6日の本番状態は保証しない。
+- 12月6日ソース確認: 5商品ページに Yahoo!ショッピング CTA、Amazon は ad-router.js の3商品マッピングのみ。C500 / KJ-200 は未確認の ASIN を追加しない。SECOM / ALSOK の4ページには広告主固定スロットあり。公式広告リンク設定、実際の表示・計測、AdSense審査・ads.txt は未受入。
+- 端末: ks-03 / ks-pc02 は今回オフライン。ks04 は別アカウントでオンラインだが、明示指定なしの自動切替禁止を維持。ブラウザおよび外部HTTPによる本番再検査は今回成立せず。Claude / Gemini 独立レビューは未実施。
+- 次回は Issue #14 の広告管理画面確認、モバイル/PC実表示、商品同一性・問い合わせフォームの非送信検査を優先する。Secret変更は明示承認が必要。成果発生を模擬する広告クリック、無断送信、未確認IDの推測登録は禁止。共有CI修復は橋側 Issue #36 の担当と重複しない。
 
 ## 1. Project
 
